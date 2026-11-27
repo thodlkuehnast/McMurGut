@@ -6,7 +6,6 @@ Manuscript status: $${\color{green}bioRxiv}$$
 https://doi.org/10.1101/2024.09.13.612865  
 <br />
 
-Next step: $${\color{orange}Peer-reviewed}$$ $${\color{orange}submission}$$
 <br />
 <br />
 <br />
